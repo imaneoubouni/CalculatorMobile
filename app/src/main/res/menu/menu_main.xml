@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/menu_standard"
+        android:title="Standard" />
+
+    <item
+        android:id="@+id/menu_scientifique"
+        android:title="Scientifique" />
+
+    <item
+        android:id="@+id/menu_convertisseur"
+        android:title="Convertisseur">
+        <menu>
+            <group >
+                <item
+                    android:id="@+id/menu_temperature"
+                    android:title="Température" />
+                <item android:id="@+id/menu_devise"
+                    android:title="devise" />
+            </group>
+
+        </menu>
+    </item>
+
+</menu>

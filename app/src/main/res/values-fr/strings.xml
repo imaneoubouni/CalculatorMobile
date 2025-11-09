@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">myapp1</string>
+    <string name="login_hint">Entrez votre identifiant</string>
+    <string name="password_hint">Entrez votre mot de passe</string>
+    <string name="login_label">Identifiant</string>
+    <string name="password_label">Mot de passe</string>
+    <string name="btn_validate">Valider</string>
+</resources>
